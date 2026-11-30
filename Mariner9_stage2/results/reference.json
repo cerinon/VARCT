@@ -1,0 +1,12 @@
+{
+  "transfer_axis_m": 17162997760,
+  "transfer_time_s": 6524002.719308855,
+  "transfer_days_6h": 302.0371629309655,
+  "target_phase_deg": 44.36114875836199,
+  "synodic_period_s": 19645697.20680044,
+  "departure_vinf_m_s": 918.3458304101223,
+  "arrival_vinf_m_s": 826.0537900264135,
+  "departure_dv_m_s": 1072.2499276812932,
+  "capture_dv_m_s": 608.0661190777165,
+  "total_dv_m_s": 1680.3160467590096
+}
