@@ -1,0 +1,10 @@
+Raw rows: 730; unique rows: 485
+Coast samples: 102
+Coast MET: 174.32 to 275.86 s
+Coast duration: 101.54 s
+Position error final / RMS / max (m): 0.333921 / 3.049352 / 30.705228
+Velocity error final / RMS / max (m/s): 0.000887 / 0.014400 / 0.145310
+Max relative energy drift: 5.611e-11
+Max relative angular momentum magnitude drift: 8.944e-11
+Max position difference with tighter tolerances (m): 0.000029
+Circular-orbit analytical test max position error (m): 0.000493
