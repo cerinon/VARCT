@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Integrated mission run
+/mission_results/
+/Mariner9_Final_Package.zip
