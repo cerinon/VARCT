@@ -1,0 +1,19 @@
+{
+  "burns": 3,
+  "duration_s": 371468.8170858845,
+  "scored_rows": 2325,
+  "final_position_error_m": 4108163.4101503715,
+  "final_velocity_error_m_s": 968.856995289489,
+  "final_mass_error_kg": -3.869435848168905,
+  "rms_position_error_m": 1657758.7876503244,
+  "actual_final_orbit": {
+    "eccentricity": 4.961158238666731e-05,
+    "periapsis_alt_m": 399956.1754851445,
+    "apoapsis_alt_m": 400027.6153596195
+  },
+  "model_final_orbit": {
+    "eccentricity": 0.6774072433901862,
+    "periapsis_alt_m": 1142102.4436340604,
+    "apoapsis_alt_m": 7282592.368484861
+  }
+}
