@@ -1,0 +1,31 @@
+{
+  "frame_checks": {
+    "Kerbin": {
+      "position_m": 4.76837158203125e-07,
+      "velocity_m_s": 3.749942721349417e-12
+    },
+    "Duna": {
+      "position_m": 0.0,
+      "velocity_m_s": 9.094947017729282e-13
+    }
+  },
+  "event_brackets_passed": true,
+  "initial_sample": 944,
+  "initial_UT_s": 24961070.990261283,
+  "escape_UT_s": 25040852.27931398,
+  "encounter_UT_s": 30361991.648155063,
+  "observed_escape_bracket_UT_s": [
+    25040844.432932917,
+    25040874.432932917
+  ],
+  "observed_encounter_bracket_UT_s": [
+    30361990.799524717,
+    30361999.799524717
+  ],
+  "comparison_UT_s": 30361999.799524717,
+  "final_position_error_m": 0.014610035576929343,
+  "final_velocity_error_m_s": 1.720481188575531e-09,
+  "predicted_entry_radius_m": 47921949.36973697,
+  "flight_time_s": 5400920.657893781,
+  "rtol": 1e-12
+}
